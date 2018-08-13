@@ -1,6 +1,12 @@
 # Introduction
 
+![image](https://user-images.githubusercontent.com/12633577/43990730-2fff620a-9d7d-11e8-98a3-b746ebfa6812.png)
+
 This repository is a part of the project **[Improving bannertopdf filter to use QPDF instead of Poppler APIs](https://summerofcode.withgoogle.com/projects/#5640715745361920)** done during the **[Google Summer of Code Program](https://summerofcode.withgoogle.com), 2018** under the mentorship of **[The Linux Foundation](https://www.linuxfoundation.org/)** as the mentoring organization.
+
+# About Me
+
+I am Sahil Arora, and I am an alumni of [Indian Institute of Technology, Mandi](https://iitmandi.ac.in). This is my second year of taking part in Google Summer of Code Program, and last year my project dealt with [adding PCLm support to cups-filters](https://github.com/sahilarora535/cups-filters-gsoc-2017/wiki/Google-Summer-of-Code-2017-|-The-Linux-Foundation---Adding-PCLm-support-to-cups-filters).
 
 # Mentors
 
@@ -14,6 +20,10 @@ Till is also a distinguished [Linux Foundation Fellow](https://www.linuxfoundati
 
   - Contact: ejb [at] ql [dot] org
   - Github: <https://github.com/jberkenbilt>
+
+# Acknowledgements
+
+I would like to express my sincere vote of thanks to my mentors, Till and Jay, for being extremely supportive throughout the project. I would also like to thank **[Tobias Hoffman](https://github.com/smilingthax)**, one of the contributors to cups-filters, for his extremely valuable inputs without which the project could not have been complete. Lastly, I would like to express my gratitide to **Aveek Basu** (basu [dot] aveek [at] gmail [dot] com), who found me last year during the Google Summer of Code selections, and for selecting me to contribute to such great projects.
 
 # About CUPS and CUPS-FILTERS
 
