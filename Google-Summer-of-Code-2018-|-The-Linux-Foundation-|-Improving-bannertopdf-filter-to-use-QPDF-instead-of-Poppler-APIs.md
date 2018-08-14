@@ -53,7 +53,7 @@ Pull request: <https://github.com/qpdf/qpdf/pull/213>
 
 # Achievements
 
-With all these, we are able to correctly replicate all the required functionalities of `bannertopdf`, at the same time eliminating Poppler from its source. The code has been merged in the [master branch of `cups-filters`](https://github.com/OpenPrinting/cups-filters) and will be released first as a long standing bug fix in Ubuntu 18.10.
+With all these, we are able to correctly replicate all the required functionalities of `bannertopdf`, at the same time eliminating Poppler from its source. The code has been merged in the [master branch of `cups-filters`](https://github.com/OpenPrinting/cups-filters) and will be released first as a long standing bug fix in **Ubuntu 18.10 Cosmic Cuttlefish**.
 
 # Code Links
 
